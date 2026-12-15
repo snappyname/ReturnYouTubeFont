@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Title Font",
+  "version": "1.0.0",
+  "description": "Removes the YouTube Marquee font from video titles.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "youtube-title-font@example.com",
+      "strict_min_version": "109.0"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "css": ["styles.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
