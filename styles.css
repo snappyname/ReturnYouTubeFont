@@ -2,6 +2,6 @@
  * Override the font stack used for the video title on the watch page.
  * The !important declaration wins over YouTube's page-level CSS.
  */
-ytd-watch-metadata[title-headline-xs] h1.ytd-watch-metadata {
-  font-family: Roboto, sans-serif !important;
+h1.ytd-watch-metadata {
+    font-family: Roboto, Arial, sans-serif !important;
 }
