@@ -5,3 +5,12 @@
 h1.ytd-watch-metadata {
     font-family: Roboto, Arial, sans-serif !important;
 }
+
+h1.ytShortsVideoTitleViewModelShortsVideoTitle {
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+yt-dynamic-text-view-model.ytPageHeaderViewModelTitleLarge
+{
+    font-family: Roboto, Arial, sans-serif !important;
+}
