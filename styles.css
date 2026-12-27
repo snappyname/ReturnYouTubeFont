@@ -1,16 +1,44 @@
 /*
- * Override the font stack used for the video title on the watch page.
+ * Universal selectors for all YouTube title/marquee elements.
+ * Using broad patterns with !important to catch all font usages automatically.
  * The !important declaration wins over YouTube's page-level CSS.
  */
-h1.ytd-watch-metadata {
+h1 {
     font-family: Roboto, Arial, sans-serif !important;
 }
 
-h1.ytShortsVideoTitleViewModelShortsVideoTitle {
+div {
     font-family: Roboto, Arial, sans-serif !important;
 }
 
-yt-dynamic-text-view-model.ytPageHeaderViewModelTitleLarge
-{
+span {
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+p {
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+a {
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+strong {
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+em {
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+.bold {
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+.light {
+    font-family: Roboto, Arial, sans-serif !important;
+}
+
+body {
     font-family: Roboto, Arial, sans-serif !important;
 }
